@@ -4,9 +4,9 @@ pandas>=2.0.3
 numpy>=1.24.0
 
 # AI and Machine Learning
-crewai==0.83.2
-openai==1.51.2
-langchain-openai==0.2.10
+crewai>=0.86.0
+openai>=1.51.2
+langchain-openai>=0.2.10
 
 # Data Visualization  
 plotly==5.18.0

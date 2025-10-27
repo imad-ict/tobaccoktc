@@ -2,6 +2,7 @@ services:
   - type: web
     name: tobacco-pricing-dashboard
     runtime: python
+    pythonVersion: 3.11.9
     buildCommand: pip install -r requirements.txt
     startCommand: streamlit run "enhanced_dashboard_with_alerts copy.py" --server.port=$PORT --server.address=0.0.0.0 --server.headless=true
     envVars:
