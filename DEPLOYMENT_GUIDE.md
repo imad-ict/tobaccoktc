@@ -3,8 +3,8 @@
 ## Prerequisites
 - GitHub account (to connect your repository)
 - Render account with credentials:
-  - Username: it@pharmalinkzz.com
-  - Password: L@hore786
+  - Username: YOUR_RENDER_EMAIL
+  - Password: YOUR_RENDER_PASSWORD
 
 ## Step-by-Step Deployment Instructions
 
@@ -29,9 +29,7 @@ git push -u origin main
 ### 2. Login to Render Dashboard
 
 1. Go to https://dashboard.render.com/
-2. Login with:
-   - Email: it@pharmalinkzz.com
-   - Password: L@hore786
+2. Login with your Render account credentials
 
 ### 3. Create New Web Service
 
@@ -64,10 +62,10 @@ Fill in the following details:
 In the **Environment Variables** section, add:
 
 1. **OPENAI_API_KEY**
-   - Value: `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`
+   - Value: `your-openai-api-key-here`
 
 2. **OPENWEATHERMAP_KEY**
-   - Value: `fdb65b20ef3e55d681c05652324d4839`
+   - Value: `your-openweathermap-api-key-here`
 
 3. **APP_TITLE**
    - Value: `Tobacco Pricing Analysis Chatbot`
