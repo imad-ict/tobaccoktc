@@ -1,10 +1,11 @@
 # Deployment Guide for Render Cloud
 
 ## Prerequisites
+
 - GitHub account (to connect your repository)
 - Render account with credentials:
-  - Username: YOUR_RENDER_EMAIL
-  - Password: YOUR_RENDER_PASSWORD
+  - Username: it@pharmalinkzz.com
+  - Password: L@hore786
 
 ## Step-by-Step Deployment Instructions
 
@@ -20,6 +21,7 @@ git commit -m "Initial commit - Tobacco Pricing Dashboard"
 ```
 
 Create a new repository on GitHub and push:
+
 ```bash
 git remote add origin https://github.com/YOUR_USERNAME/tobacco-pricing-dashboard.git
 git branch -M main
@@ -29,7 +31,9 @@ git push -u origin main
 ### 2. Login to Render Dashboard
 
 1. Go to https://dashboard.render.com/
-2. Login with your Render account credentials
+2. Login with:
+   - Email: it@pharmalinkzz.com
+   - Password: L@hore786
 
 ### 3. Create New Web Service
 
@@ -48,11 +52,11 @@ Fill in the following details:
 - **Branch**: `main`
 - **Root Directory**: Leave empty
 - **Runtime**: `Python 3`
-- **Build Command**: 
+- **Build Command**:
   ```
   pip install -r requirements.txt
   ```
-- **Start Command**: 
+- **Start Command**:
   ```
   streamlit run "enhanced_dashboard_with_alerts copy.py" --server.port=$PORT --server.address=0.0.0.0 --server.headless=true
   ```
@@ -62,15 +66,19 @@ Fill in the following details:
 In the **Environment Variables** section, add:
 
 1. **OPENAI_API_KEY**
-   - Value: `your-openai-api-key-here`
+
+   - Value: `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`
 
 2. **OPENWEATHERMAP_KEY**
-   - Value: `your-openweathermap-api-key-here`
+
+   - Value: `fdb65b20ef3e55d681c05652324d4839`
 
 3. **APP_TITLE**
+
    - Value: `Tobacco Pricing Analysis Chatbot`
 
 4. **APP_DESCRIPTION**
+
    - Value: `Interactive chatbot for tobacco pricing data analysis using CrewAI agents`
 
 5. **PYTHON_VERSION**
@@ -93,6 +101,7 @@ In the **Environment Variables** section, add:
 ### 8. Access Your App
 
 Once deployed, Render will provide a URL like:
+
 ```
 https://tobacco-pricing-dashboard.onrender.com
 ```
@@ -112,21 +121,25 @@ The following files are included for Render deployment:
 ## Troubleshooting
 
 ### Build Fails
+
 - Check that all dependencies in `requirements.txt` are compatible
 - Review build logs in Render dashboard
 
 ### App Won't Start
+
 - Verify environment variables are set correctly
 - Check that CSV data file is included in repository
 - Review deploy logs for errors
 
 ### App Crashes
+
 - Check if PORT environment variable is being used correctly
 - Verify all required files are in the repository
 
 ## Auto-Deploy Setup
 
 Enable auto-deploy for continuous deployment:
+
 1. Go to your service settings in Render
 2. Enable "Auto-Deploy" for the main branch
 3. Every git push will trigger a new deployment
@@ -138,12 +151,14 @@ Enable auto-deploy for continuous deployment:
 ## Support
 
 For Render-specific issues, visit:
+
 - Documentation: https://render.com/docs
 - Support: https://render.com/support
 
 ## Cost Estimate
 
 - **Free Tier**: $0/month
+
   - 750 hours/month
   - App sleeps after inactivity
   - Wakes up on request
@@ -152,4 +167,3 @@ For Render-specific issues, visit:
   - Always running
   - Better performance
   - No sleep mode
-
