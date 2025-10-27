@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: tobacco-pricing-dashboard
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: streamlit run "enhanced_dashboard_with_alerts copy.py" --server.port=$PORT --server.address=0.0.0.0 --server.headless=true
+    envVars:
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: OPENWEATHERMAP_KEY
+        sync: false
+      - key: APP_TITLE
+        value: Tobacco Pricing Analysis Chatbot
+      - key: APP_DESCRIPTION
+        value: Interactive chatbot for tobacco pricing data analysis using CrewAI agents
+      - key: PYTHON_VERSION
+        value: 3.11.0
+

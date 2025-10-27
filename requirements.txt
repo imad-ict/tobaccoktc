@@ -1,0 +1,23 @@
+# Core Dependencies
+streamlit==1.39.0
+pandas==2.0.3
+numpy==1.25.2
+
+# AI and Machine Learning
+crewai==0.83.2
+openai==1.51.2
+langchain-openai==0.2.10
+
+# Data Visualization  
+plotly==5.18.0
+matplotlib>=3.7.0
+
+# Data Processing and Analysis
+scikit-learn==1.3.2
+scipy>=1.11.0
+
+# Environment Management
+python-dotenv==1.0.0
+
+# Additional Tools
+requests>=2.31.0 
